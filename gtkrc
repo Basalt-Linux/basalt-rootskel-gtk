@@ -1,0 +1,13 @@
+# Basalt Server graphical installer theme colours.
+# Selection and progress bar use Basalt orange #FF5A00.
+style "basalt-orange" {
+  bg[SELECTED] = "#FF5A00"
+  base[SELECTED] = "#FF5A00"
+  fg[SELECTED] = "#FFFFFF"
+  text[SELECTED] = "#FFFFFF"
+  bg[PRELIGHT] = "#FF5A00"
+}
+class "GtkTreeView" style "basalt-orange"
+class "GtkList" style "basalt-orange"
+class "GtkProgressBar" style "basalt-orange"
+widget_class "*GtkProgressBar*" style "basalt-orange"
