@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: rootskel-gtk
-Source: https://github.com/Basalt-Linux/basalt-rootskel-gtk
+Source: https://salsa.debian.org/installer-team/rootskel-gtk
 
 Files: *
 Copyright: 2005-2024 Debian Installer Team <debian-boot@lists.debian.org>
