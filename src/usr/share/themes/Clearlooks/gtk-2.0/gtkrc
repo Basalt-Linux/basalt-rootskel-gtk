@@ -17,8 +17,6 @@ style "clearlooks-default"
 #	GtkScrollbar	::has-secondary-forward-stepper  = 1
 #	GtkScrollbar	::has-secondary-backward-stepper = 1
 
-	GtkEntry	::cursor_color		= "#ff5a00"
-	GtkTextView	::cursor_color		= "#ff5a00"
 
 	GtkButton	::child-displacement-x = 1
 	GtkButton	::child-displacement-y = 1
@@ -31,30 +29,30 @@ style "clearlooks-default"
 	fg[NORMAL]		= "#000000" # black
 	fg[PRELIGHT]		= "#000000" # black
 	fg[SELECTED]		= "#ffffff" # white
-	fg[ACTIVE]		= "#ffffff" # white
-	fg[INSENSITIVE]		= "#b5b3ac" # dark beige
+	fg[ACTIVE]		= "#000000" # black
+	fg[INSENSITIVE]		= "#b3b3b3" # grey
 
-	bg[NORMAL]		= "#ede9e3"
-	bg[PRELIGHT]		= "#ff7a33" # Basalt orange, light
+	bg[NORMAL]		= "#ffffff" # white
+	bg[PRELIGHT]		= "#e6e6e6" # grey
 	bg[SELECTED]		= "#ff5a00" # Basalt orange
-	bg[INSENSITIVE]		= "#efebe5" # beige
-	bg[ACTIVE]		= "#d94f00" # Basalt orange, dark
+	bg[INSENSITIVE]		= "#fafafa" # light grey
+	bg[ACTIVE]		= "#ffffff" # white
 
-	base[NORMAL]		= "#ffffff" # white
-	base[PRELIGHT]		= "#ff7a33" # Basalt orange, light
-	base[ACTIVE]		= "#d94f00" # Basalt orange, dark
+	base[NORMAL]		= "#fafafa" # light grey
+	base[PRELIGHT]		= "#e6e6e6" # grey
+	base[ACTIVE]		= "#ff5a00" # Basalt orange
 	base[SELECTED]		= "#ff5a00" # Basalt orange
-	base[INSENSITIVE]	= "#efebe5" # beige
+	base[INSENSITIVE]	= "#fafafa" # light grey
 
 	text[NORMAL]		= "#000000" # black
 	text[PRELIGHT]		= "#000000" # black
 	text[ACTIVE]		= "#ffffff" # white
 	text[SELECTED]		= "#ffffff" # white
-	text[INSENSITIVE]	= "#b5b3ac" # dark beige
+	text[INSENSITIVE]	= "#b3b3b3" # grey
 
 	engine "clearlooks"
 	{
-	scrollbar_color		= "#ff5a00"
+	scrollbar_color		= "#b3b3b3" # grey
 	menubarstyle		= 2	# 0 = flat, 1 = sunken, 2 = flat gradient
 	#menuitemstyle		= 1	# 0 = flat, 1 = 3d-ish (gradient), 2 = 3d-ish (button)
 	#listviewitemstyle	= 1	# 0 = flat, 1 = 3d-ish (gradient)
@@ -77,20 +75,20 @@ style "clearlooks-wider" = "clearlooks-default"
 
 style "clearlooks-button" = "clearlooks-wider"
 {
-	bg[NORMAL]	= "#f6f4f1"
-	bg[INSENSITIVE]	= "#efebe5"
-	bg[PRELIGHT]	= "#ff7a33"
-	bg[SELECTED]	= "#ff5a00"
-	bg[ACTIVE]	= "#d94f00"
+	bg[NORMAL]	= "#eeeeee"
+	bg[INSENSITIVE]	= "#fafafa"
+	bg[PRELIGHT]	= "#ffffff"
+	bg[SELECTED]	= "#ffffff"
+	bg[ACTIVE]	= "#ffffff"
 	fg[PRELIGHT]	= "#000000"
-	fg[SELECTED]	= "#ffffff"
-	fg[ACTIVE]	= "#ffffff"
+	fg[SELECTED]	= "#000000"
+	fg[ACTIVE]	= "#000000"
 }
 
 style "clearlooks-notebook" = "clearlooks-wide"
 {
-	bg[NORMAL]	= "#efebe5"
-	bg[INSENSITIVE] = "#efebe5"
+	bg[NORMAL]	= "#fafafa"
+	bg[INSENSITIVE] = "#fafafa"
 }
 
 style "clearlooks-tasklist" = "clearlooks-default"
@@ -104,9 +102,9 @@ style "clearlooks-menu" = "clearlooks-default"
 	xthickness = 2
 	ythickness = 1
 	bg[NORMAL] = "#ffffff"
-	bg[PRELIGHT] = "#ff7a33"
+	bg[PRELIGHT] = "#e6e6e6"
 	bg[SELECTED] = "#ff5a00"
-	bg[ACTIVE] = "#d94f00"
+	bg[ACTIVE] = "#ffffff"
 }
 
 style "clearlooks-menubar-item" = "clearlooks-button"
@@ -130,14 +128,14 @@ style "clearlooks-tree" = "clearlooks-default"
 
 style "clearlooks-frame-title" = "clearlooks-default"
 {
-	fg[NORMAL] = "#404040"
+	fg[NORMAL] = "#383c4a"
 }
 
 style "clearlooks-tooltips" = "clearlooks-default"
 {
 	xthickness = 4
 	ythickness = 4
-	bg[NORMAL] = "#f6f4f1"
+	bg[NORMAL] = "#ffffff"
 }
 
 style "clearlooks-progressbar" = "clearlooks-wide"
@@ -145,17 +143,17 @@ style "clearlooks-progressbar" = "clearlooks-wide"
 	xthickness	= 1
 	ythickness	= 1
 	fg[NORMAL]	= "#ffffff"
-	fg[PRELIGHT]	= "#000000"
+	fg[PRELIGHT]	= "#ffffff"
 	fg[SELECTED]	= "#ffffff"
 	fg[ACTIVE]	= "#ffffff"
 	bg[NORMAL]	= "#ff5a00"
-	bg[PRELIGHT]	= "#ff7a33"
+	bg[PRELIGHT]	= "#ff5a00"
 	bg[SELECTED]	= "#ff5a00"
-	bg[ACTIVE]	= "#d94f00"
-	base[NORMAL]	= "#ff5a00"
-	base[PRELIGHT]	= "#ff7a33"
-	base[SELECTED]	= "#ff5a00"
-	base[ACTIVE]	= "#d94f00"
+	bg[ACTIVE]	= "#ff5a00"
+	base[NORMAL]	= "#fafafa"
+	base[PRELIGHT]	= "#fafafa"
+	base[SELECTED]	= "#fafafa"
+	base[ACTIVE]	= "#fafafa"
 }
 
 style "clearlooks-combo" = "clearlooks-button"
@@ -164,7 +162,7 @@ style "clearlooks-combo" = "clearlooks-button"
 
 style "clearlooks-menubar" = "blackrock-default"
 {
-	bg[NORMAL]	= "#ff5a00"
+	bg[NORMAL]	= "#eeeeee"
 }
 
 # widget styles
