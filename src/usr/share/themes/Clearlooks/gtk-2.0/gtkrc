@@ -17,6 +17,9 @@ style "clearlooks-default"
 #	GtkScrollbar	::has-secondary-forward-stepper  = 1
 #	GtkScrollbar	::has-secondary-backward-stepper = 1
 
+	GtkEntry	::cursor_color		= "#ff5a00"
+	GtkTextView	::cursor_color		= "#ff5a00"
+
 	GtkButton	::child-displacement-x = 1
 	GtkButton	::child-displacement-y = 1
 
@@ -26,7 +29,7 @@ style "clearlooks-default"
 	ythickness = 1
 
 	fg[NORMAL]		= "#000000" # black
-	fg[PRELIGHT]		= "#ffffff" # white
+	fg[PRELIGHT]		= "#000000" # black
 	fg[SELECTED]		= "#ffffff" # white
 	fg[ACTIVE]		= "#ffffff" # white
 	fg[INSENSITIVE]		= "#b5b3ac" # dark beige
@@ -38,13 +41,13 @@ style "clearlooks-default"
 	bg[ACTIVE]		= "#d94f00" # Basalt orange, dark
 
 	base[NORMAL]		= "#ffffff" # white
-	base[PRELIGHT]		= "#ff8a3d" # Basalt orange, light
+	base[PRELIGHT]		= "#ff7a33" # Basalt orange, light
 	base[ACTIVE]		= "#d94f00" # Basalt orange, dark
 	base[SELECTED]		= "#ff5a00" # Basalt orange
 	base[INSENSITIVE]	= "#e8e5de" # beige
 
 	text[NORMAL]		= "#000000" # black
-	text[PRELIGHT]		= "#ffffff" # white
+	text[PRELIGHT]		= "#000000" # black
 	text[ACTIVE]		= "#ffffff" # white
 	text[SELECTED]		= "#ffffff" # white
 	text[INSENSITIVE]	= "#b5b3ac" # dark beige
@@ -76,7 +79,7 @@ style "clearlooks-button" = "clearlooks-wider"
 {
 	bg[NORMAL]	= "#f6f4f1"
 	bg[INSENSITIVE]	= "#f2efeb"
-	bg[PRELIGHT]	= "#ffe0d1"
+	bg[PRELIGHT]	= "#ff7a33"
 	bg[SELECTED]	= "#ff5a00"
 	bg[ACTIVE]	= "#d94f00"
 	fg[PRELIGHT]	= "#000000"
@@ -115,8 +118,8 @@ style "clearlooks-menu-item" = "clearlooks-default"
 {
 	xthickness	= 2
 	ythickness	= 3
-	fg[PRELIGHT]	= "#ffffff"
-	text[PRELIGHT]	= "#ffffff"
+	fg[PRELIGHT]	= "#000000"
+	text[PRELIGHT]	= "#000000"
 }
 
 style "clearlooks-tree" = "clearlooks-default"
@@ -142,7 +145,7 @@ style "clearlooks-progressbar" = "clearlooks-wide"
 	xthickness	= 1
 	ythickness	= 1
 	fg[NORMAL]	= "#ffffff"
-	fg[PRELIGHT]	= "#ffffff"
+	fg[PRELIGHT]	= "#000000"
 	fg[SELECTED]	= "#ffffff"
 	fg[ACTIVE]	= "#ffffff"
 	bg[NORMAL]	= "#ff5a00"
@@ -150,7 +153,7 @@ style "clearlooks-progressbar" = "clearlooks-wide"
 	bg[SELECTED]	= "#ff5a00"
 	bg[ACTIVE]	= "#d94f00"
 	base[NORMAL]	= "#ff5a00"
-	base[PRELIGHT]	= "#ff8a3d"
+	base[PRELIGHT]	= "#ff7a33"
 	base[SELECTED]	= "#ff5a00"
 	base[ACTIVE]	= "#d94f00"
 }
