@@ -44,7 +44,7 @@ style "clearlooks-default"
 	base[PRELIGHT]		= "#ff7a33" # Basalt orange, light
 	base[ACTIVE]		= "#d94f00" # Basalt orange, dark
 	base[SELECTED]		= "#ff5a00" # Basalt orange
-	base[INSENSITIVE]	= "#e8e5de" # beige
+	base[INSENSITIVE]	= "#efebe5" # beige
 
 	text[NORMAL]		= "#000000" # black
 	text[PRELIGHT]		= "#000000" # black
@@ -78,7 +78,7 @@ style "clearlooks-wider" = "clearlooks-default"
 style "clearlooks-button" = "clearlooks-wider"
 {
 	bg[NORMAL]	= "#f6f4f1"
-	bg[INSENSITIVE]	= "#f2efeb"
+	bg[INSENSITIVE]	= "#efebe5"
 	bg[PRELIGHT]	= "#ff7a33"
 	bg[SELECTED]	= "#ff5a00"
 	bg[ACTIVE]	= "#d94f00"
@@ -137,7 +137,7 @@ style "clearlooks-tooltips" = "clearlooks-default"
 {
 	xthickness = 4
 	ythickness = 4
-	bg[NORMAL] = { 1.0,1.0,0.75 }
+	bg[NORMAL] = "#f6f4f1"
 }
 
 style "clearlooks-progressbar" = "clearlooks-wide"
