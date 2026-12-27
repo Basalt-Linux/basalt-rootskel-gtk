@@ -1,7 +1,8 @@
 Source: rootskel-gtk
 Section: debian-installer
 Priority: optional
-Maintainer: Basalt Linux <>
+Maintainer: Basalt Linux
+XSBC-Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
 Build-Depends: debhelper-compat (= 13), librsvg2-bin
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
