@@ -1,6 +1,7 @@
 rootskel-gtk (14.0.2+basalt2) unstable; urgency=medium
 
-  * Reduce the installer colour scheme to three orange shades.
+  * Reduce the installer colour scheme to eleven colours in total,
+    with three orange shades.
   * Use black text on hover and an orange text cursor.
 
  -- Basalt Linux  Sun, 27 Dec 2026 09:31:00 +0500
