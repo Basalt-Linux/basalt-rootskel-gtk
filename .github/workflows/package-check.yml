@@ -1,0 +1,25 @@
+name: Package check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends build-essential debhelper librsvg2-bin dpkg-dev
+      - name: Build package
+        run: ./debian/rules binary
+      - name: Check package contents
+        run: |
+          ls -l ../rootskel-gtk_*_*.udeb
+          dpkg-deb --contents ../rootskel-gtk_*_*.udeb
