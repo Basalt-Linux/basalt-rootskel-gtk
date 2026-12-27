@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="75" viewBox="0 0 800 75">
   <rect width="800" height="75" fill="#191919"/>
-  <polygon points="610,0 800,0 800,75 690,75" fill="#242424"/>
+  <polygon points="610,0 800,0 800,75 690,75" fill="#191919"/>
   <polygon points="735,0 800,0 800,75 770,75" fill="#FF5A00" opacity="0.18"/>
   <rect y="70" width="800" height="5" fill="#FF5A00"/>
   <g transform="translate(249.70 8) scale(0.089404) translate(-720 -214)">
