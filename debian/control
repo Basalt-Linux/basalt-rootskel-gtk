@@ -1,0 +1,16 @@
+Source: rootskel-gtk
+Section: debian-installer
+Priority: optional
+Maintainer: Basalt Linux <>
+Build-Depends: debhelper-compat (= 13), librsvg2-bin
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://basaltlinux.gitlab.io
+Vcs-Browser: https://github.com/Basalt-Linux/basalt-rootskel-gtk
+Vcs-Git: https://github.com/Basalt-Linux/basalt-rootskel-gtk.git
+
+Package: rootskel-gtk
+Package-Type: udeb
+Architecture: any
+Depends: ${misc:Depends}, rootskel
+Description: graphics for use in the graphical installer (gtk user interface)
